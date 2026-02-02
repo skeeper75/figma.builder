@@ -8,6 +8,7 @@ Figma Builder는 Figma 디자인과 HTML 레이아웃 간의 정확한 분석, �
 
 ## 핵심 기능 (Core Features)
 
+### 레이아웃 분석 및 변환
 - **레이아웃 분석**: HTML 기반 레이아웃 구조 자동 분석
 - **좌표 변환**: HTML 상대 좌표를 Figma 절대 좌표로 변환
 - **계층 구조 빌딩**: 분석된 레이아웃으로부터 Figma 노드 계층 구조 생성
@@ -15,6 +16,28 @@ Figma Builder는 Figma 디자인과 HTML 레이아웃 간의 정확한 분석, �
 - **레이아웃 비교**: HTML 요소와 Figma 노드 간의 정확도 비교
 - **와이어프레임 생성**: 분석된 레이아웃으로부터 시각적 와이어프레임 생성
 - **반응형 지원**: Desktop/Tablet/Mobile 브레이크포인트 완전 지원
+
+### 위젯 매핑 시스템 (v1.2.0)
+- **Elementor 위젯 매핑 테이블**: 33개 위젯에 대한 완전한 매핑 지원
+  - 이미지 갤러리 위젯 (IMAGE_GALLERY, MAIN_IMAGE, THUMBNAIL_GRID)
+  - 내비게이션 위젯 (BREADCRUMB, PAGINATION)
+  - 상품 정보 위젯 (PRODUCT_TITLE, PRODUCT_PRICE, PRODUCT_SHORT_DESCRIPTION)
+  - 옵션 폼 위젯 (SIZE_OPTION, PAPER_OPTION, PRINT_OPTION, QUANTITY_INPUT)
+  - 탭 위젯 (TABS_CONTAINER, TABS_NAV, TAB_PANEL)
+  - 액션 버튼 위젯 (ADD_TO_CART_BUTTON, BUY_NOW_BUTTON)
+  - 리뷰 위젯 (REVIEWS_SECTION, REVIEW_LIST, REVIEW_FORM)
+  - 관련 상품 위젯 (RELATED_PRODUCTS, UPSELL_PRODUCTS, CROSS_SELL_PRODUCTS)
+
+### Woodmart 그리드 시스템 (v1.2.0)
+- **12열 그리드 시스템 지원**: Woodmart 테마의 그리드 시스템 완벽 지원
+  - COLUMNS: 12, GUTTER: 30px, MAX_WIDTH: 1200px
+  - 반응형 브레이크포인트: Desktop (>=1024px), Tablet (768-1023px), Mobile (<768px)
+
+### CSS → Figma Auto Layout 변환 (v1.2.0)
+- **Display 속성 변환**: block, flex, grid → Figma layoutMode
+- **Flexbox 정렬 변환**: justifyContent, alignItems → Figma alignment
+- **사이징 모드 변환**: auto, fixed → Figma sizingMode
+- **패딩 및 간격 변환**: padding, gap → Figma padding/itemSpacing
 
 ## 설치 (Installation)
 
@@ -343,5 +366,6 @@ MIT
 
 ---
 
-**버전**: 1.1.0
+**버전**: 1.2.0
 **마지막 업데이트**: 2026-02-02
+**최신 릴리스**: SPEC-FIGMA-005 레이아웃 분석 파이프라인 v1.2.0
