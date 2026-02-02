@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>메인 섹션 와이어프레임 - Tablet</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Pretendard', sans-serif;
+            background: #f5f5f5;
+            padding: 40px 20px;
+        }
+
+        .wireframe-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .wireframe-header h1 {
+            font-size: 28px;
+            color: #333333;
+            margin-bottom: 10px;
+        }
+
+        .wireframe-header p {
+            font-size: 14px;
+            color: #33333399;
+        }
+
+        .wireframe-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            padding: 30px;
+        }
+
+        .legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 6px;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            color: #333333;
+        }
+
+        .legend-color {
+            width: 24px;
+            height: 16px;
+            border-radius: 3px;
+            border: 1px solid #dddddd;
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: 450px 1fr;
+            gap: 30px;
+        }
+
+        .section-wrapper {
+            position: relative;
+            margin-bottom: 20px;
+        }
+
+        .section-label {
+            position: absolute;
+            top: -10px;
+            left: 15px;
+            background: #4fc3f7;
+            color: white;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 2px 8px;
+            border-radius: 3px;
+            z-index: 10;
+        }
+
+        .wireframe-section {
+            border: 2px solid #dddddd;
+            border-radius: 6px;
+            padding: 20px;
+            position: relative;
+            min-height: 100px;
+        }
+
+        .wireframe-element {
+            border: 2px dashed #dddddd;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            font-size: 12px;
+            color: #33333399;
+        }
+
+        .dimension-label {
+            position: absolute;
+            bottom: 5px;
+            right: 5px;
+            font-size: 10px;
+            color: #33333366;
+            background: rgba(255,255,255,0.9);
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+
+        .breakpoint-info {
+            margin-top: 30px;
+            padding: 15px;
+            background: #f5f5f5;
+            border-radius: 4px;
+        }
+
+        .breakpoint-info h3 {
+            font-size: 14px;
+            color: #333333;
+            margin-bottom: 10px;
+        }
+
+        .breakpoint-item {
+            font-size: 12px;
+            color: #33333399;
+            margin: 5px 0;
+        }
+
+        .breakpoint-badge {
+            display: inline-block;
+            background: #4caf50;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 3px;
+            margin-right: 8px;
+            font-weight: 600;
+        }
+
+        @media (max-width: 1024px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="wireframe-header">
+        <h1>메인 섹션 와이어프레임</h1>
+        <p>프리미엄엽서 상세페이지 레이아웃 (Tablet)</p>
+    </div>
+
+    <div class="wireframe-container">
+        <!-- Legend -->
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-color" style="background: #e8f4f8; border-color: #4fc3f7;"></div>
+                <span>이미지 갤러리 섹션</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #fff9e6; border-color: #ffb300;"></div>
+                <span>상품 상세 정보</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #e3f2fd; border-color: #2196f3;"></div>
+                <span>이미지/미디어</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #c8e6c9; border-color: #4caf50;"></div>
+                <span>가격/결제</span>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            
+            <div class="section-wrapper">
+                <span class="section-label" style="background: #4fc3f7;">Breadcrumb</span>
+                <div class="wireframe-section" style="background: #e8f4f8; border-color: #4fc3f7;">
+                    
+                    <div class="wireframe-element" style="width: 400px; height: 300px;">
+                        Breadcrumb Items
+                        <span class="dimension-label">400x300</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-wrapper">
+                <span class="section-label" style="background: #ffb300;">TitleSection</span>
+                <div class="wireframe-section" style="background: #fff9e6; border-color: #ffb300;">
+                    
+                    <div class="wireframe-element" style="width: 400px; height: 300px;">
+                        ProductTitle
+                        <span class="dimension-label">400x300</span>
+                    </div>
+                    
+                    <div class="wireframe-element" style="width: 400px; height: 300px;">
+                        Price
+                        <span class="dimension-label">400x300</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-wrapper">
+                <span class="section-label" style="background: #2196f3;">ImageGallery</span>
+                <div class="wireframe-section" style="background: #e3f2fd; border-color: #2196f3;">
+                    
+                    <div class="wireframe-element" style="width: 400px; height: 300px;">
+                        MainImagePreview
+                        <span class="dimension-label">400x300</span>
+                    </div>
+                    
+                    <div class="wireframe-element" style="width: 400px; height: 300px;">
+                        ThumbnailGrid
+                        <span class="dimension-label">400x300</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-wrapper">
+                <span class="section-label" style="background: #4caf50;">ProductOptionsForm</span>
+                <div class="wireframe-section" style="background: #c8e6c9; border-color: #4caf50;">
+                    
+                    <div class="wireframe-element" style="width: 400px; height: 300px;">
+                        SizeOption
+                        <span class="dimension-label">400x300</span>
+                    </div>
+                    
+                    <div class="wireframe-element" style="width: 400px; height: 300px;">
+                        PaperOption
+                        <span class="dimension-label">400x300</span>
+                    </div>
+                    
+                    <div class="wireframe-element" style="width: 400px; height: 300px;">
+                        PrintOption
+                        <span class="dimension-label">400x300</span>
+                    </div>
+                    
+                    <div class="wireframe-element" style="width: 400px; height: 300px;">
+                        QuantityInput
+                        <span class="dimension-label">400x300</span>
+                    </div>
+                    
+                    <div class="wireframe-element" style="width: 400px; height: 300px;">
+                        CornerOption
+                        <span class="dimension-label">400x300</span>
+                    </div>
+                    
+                    <div class="wireframe-element" style="width: 400px; height: 300px;">
+                        OshiOption
+                        <span class="dimension-label">400x300</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Breakpoint Info -->
+        <div class="breakpoint-info">
+            <h3>📐 반응형 브레이크포인트 (Responsive Breakpoints)</h3>
+            <div class="breakpoint-item">
+                <span class="breakpoint-badge">Desktop</span>
+                ≥ 1024px: 2열 그리드
+            </div>
+            <div class="breakpoint-item">
+                <span class="breakpoint-badge">Tablet</span>
+                768px - 1023px: 2열 그리드 (축소)
+            </div>
+            <div class="breakpoint-item">
+                <span class="breakpoint-badge">Mobile</span>
+                < 768px: 1열 그리드
+            </div>
+        </div>
+    </div>
+</body>
+</html>
