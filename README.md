@@ -8,6 +8,30 @@ Figma Builder는 Figma 디자인과 HTML 레이아웃 간의 정확한 분석, �
 
 ## 핵심 기능 (Core Features)
 
+### 인쇄 견적 시스템 (v1.3.0)
+- **실시간 견적 계산**: 옵셋/디지털 인쇄 방식에 따른 정확한 가격 계산
+  - 용지 타입/크기/수량별 정교한 가격 책정
+  - 수량별 할인 시스템 (최대 25%)
+  - 다양한 추가 옵션 (코팅, 박색, 엠보싱, 재단, 제본)
+  - 지역별 배송비 자동 계산
+  - 긴급 주문 추가비 지원
+
+- **REST API 엔드포인트**: 완전한 REST API 지원
+  - POST /api/quote - 단일 견적 계산
+  - POST /api/quote/batch - 배치 견적 계산 (최대 100개)
+  - GET /api/quote/:requestId - 견적 조회
+  - GET /api/quote/health - 건강 체크
+
+- **타입 안전한 구현**: TypeScript + Zod 스키마 검증
+  - 런타임 유효성 검증
+  - 완전한 타입 정의 (Enum, Interface, Schema)
+  - 커스텀 가격 정책 지원
+
+- **견적 유효기간 관리**: 7일 유효기간 자동 관리
+  - UUID 기반 견적 식별
+  - 만료된 견적 자동 정리
+  - 유효성 확인 유틸리티
+
 ### 레이아웃 분석 및 변환
 - **레이아웃 분석**: HTML 기반 레이아웃 구조 자동 분석
 - **좌표 변환**: HTML 상대 좌표를 Figma 절대 좌표로 변환
@@ -350,6 +374,12 @@ figma.builder/
 - [SPEC-FIGMA-001: Figma 디자인 분석](./.moai/specs/SPEC-FIGMA-001/spec.md)
 - [SPEC-FIGMA-002: HTML 콘텐츠 추출](./.moai/specs/SPEC-FIGMA-002/spec.md)
 - [SPEC-FIGMA-005: 메인 섹션 레이아웃 분석](./.moai/specs/SPEC-FIGMA-005/spec.md)
+- [SPEC-PRINT-008: 인쇄 자동주문 견적 시스템](./.moai/specs/SPEC-PRINT-008/spec.md)
+
+### API 문서 (API Documentation)
+- [인쇄 견적 API 가이드](./docs/QUOTE_API_GUIDE.md)
+- [인쇄 견적 사용자 가이드](./docs/PRINTING_QUOTE_USER_GUIDE.md)
+- [인쇄 견적 구현 요약](./docs/printing-quote-implementation-summary.md)
 
 ### 상세 분석 문서 (Detailed Analysis)
 - [Design 페이지 구조 분석](./.moai/specs/SPEC-FIGMA-005/analysis/design-page-structure-analysis.md)
@@ -366,6 +396,6 @@ MIT
 
 ---
 
-**버전**: 1.2.0
-**마지막 업데이트**: 2026-02-02
-**최신 릴리스**: SPEC-FIGMA-005 레이아웃 분석 파이프라인 v1.2.0
+**버전**: 1.3.0
+**마지막 업데이트**: 2026-02-09
+**최신 릴리스**: SPEC-PRINT-008 인쇄 자동주문 견적 시스템 v1.3.0
